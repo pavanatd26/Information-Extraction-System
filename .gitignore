@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.streamlit/
+outputs/*
+!outputs/.gitkeep
+models/*
+!models/.gitkeep
+datasets/*
+!datasets/sample_reports/
+*.log
+.DS_Store

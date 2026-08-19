@@ -1,0 +1,2 @@
+SYNTHETIC DEMONSTRATION DATA — NOT REAL PATIENT DATA.
+A synthetic patient was evaluated for cancer at City Hospital in June 2024. A biopsy was performed on 10 June 2024. Treatment was started after the diagnosis, and a follow-up imaging study was scheduled for July 2024.

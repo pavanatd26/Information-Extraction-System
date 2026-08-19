@@ -1,0 +1,2 @@
+SYNTHETIC DEMONSTRATION DATA — NOT REAL PATIENT DATA.
+Anita Rao was evaluated at Sunrise Hospital in March 2024 for diabetes and fatigue. Dr. Mehta diagnosed diabetes mellitus and prescribed metformin. A blood test was performed on 18 March 2024. Follow-up was planned for April 2024.

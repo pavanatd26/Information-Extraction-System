@@ -1,0 +1,2 @@
+SYNTHETIC DEMONSTRATION DATA — NOT REAL PATIENT DATA.
+John Smith was admitted to City Hospital on 12 January 2024 with fever and chest pain. Dr. Priya diagnosed pneumonia and prescribed azithromycin. The patient underwent a chest X-ray on 15 January 2024. His condition improved and he was discharged on 20 January 2024.

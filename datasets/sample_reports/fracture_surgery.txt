@@ -1,0 +1,2 @@
+SYNTHETIC DEMONSTRATION DATA — NOT REAL PATIENT DATA.
+A synthetic patient was admitted to City Hospital on 2 May 2024 after a fracture. Surgical repair was performed on 3 May 2024. A follow-up X-ray was performed on 17 May 2024, and the patient improved after treatment.

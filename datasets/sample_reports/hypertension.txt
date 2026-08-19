@@ -1,0 +1,2 @@
+SYNTHETIC DEMONSTRATION DATA — NOT REAL PATIENT DATA.
+Ravi Kumar visited Green Valley Hospital on 5 February 2024 with headache and high blood pressure. Dr. Singh diagnosed hypertension and prescribed aspirin. His condition improved during follow-up and he was discharged on 12 February 2024.
